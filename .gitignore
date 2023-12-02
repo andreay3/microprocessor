@@ -1,0 +1,4 @@
+trace
+*.exe
+*.o
+output.txt
